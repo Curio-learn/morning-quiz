@@ -50,21 +50,21 @@ body{margin:0}
 <script>
 /* QUIZ DATA: replaced daily. Each question: q, options (4), answer (index), why. */
 const QUIZ = {
-  date: "Saturday 28 November 2026",
+  date: "Sunday 29 November 2026",
   intro: "12 questions on today's Morning Briefing. Tap an answer to see whether you're right and why.",
   questions: [
-    {q:"How much did the S&P 500 rise in Friday's shortened session?",o:["0.6%", "1.60%", "2.31%", "4.69%"],a:1,w:"The S&P 500 closed up 1.60% at 7,297.49."},
-    {q:"Which index jumped 4.69% on Friday?",o:["Dow Jones", "Russell 2000", "Nasdaq Composite", "Philadelphia semiconductor index"],a:3,w:"Chip stocks led the rebound, with the semiconductor index up 4.69%."},
-    {q:"How much did the Nasdaq Composite gain over the week?",o:["6.68%", "2.31%", "5.46%", "9.1%"],a:0,w:"The Nasdaq rose from 22,617.73 to 24,129.50, up 6.68% for the week."},
-    {q:"Who has launched a trade-secrets countersuit against Apple, per the FT?",o:["Google", "Samsung", "OpenAI", "Nvidia"],a:2,w:"OpenAI accused Apple of stealing trade secrets."},
-    {q:"What did Salesforce forecast for Black Friday sales?",o:["$7.1 billion", "$83 billion", "$45 billion", "$150 billion"],a:1,w:"Salesforce sees Black Friday sales hitting $83 billion; Thanksgiving itself delivered a record $7.1 billion."},
-    {q:"What was Albanese's Newspoll net approval, a new low?",o:["Minus 12", "Minus 22", "Minus 41", "Minus 31"],a:3,w:"Net approval fell to minus 31, with Labor and One Nation tied at 27% primary."},
-    {q:"Which Liberal senator defected to One Nation?",o:["Leah Blyth", "Jane Hume", "Sarah Henderson", "Maria Kovacic"],a:0,w:"South Australian senator Leah Blyth announced her defection on Thursday."},
-    {q:"Which state is carved out of the new national gas reservation scheme?",o:["Queensland", "Western Australia", "Victoria", "Northern Territory"],a:1,w:"WA is carved out because it has had its own 15% reservation policy since 2006."},
-    {q:"Who leads the Coalition into today's Victorian election?",o:["Brad Battin", "Matthew Guy", "Jess Wilson", "John Pesutto"],a:2,w:"Jess Wilson leads the Coalition against Labor's Jacinta Allan."},
-    {q:"What is OPEC+ expected to do at Sunday's meeting?",o:["Cut output sharply", "Keep output targets unchanged through at least Q1 2027", "Raise output by 1 million barrels a day", "Suspend quotas"],a:1,w:"Reuters reported an in-principle deal to hold targets through at least the first quarter of 2027."},
-    {q:"What does 'apophenia' mean?",o:["Seeing meaningful patterns in random things", "Fear of open spaces", "A sudden loss of speech", "Excessive optimism"],a:0,w:"Merriam-Webster: the tendency to perceive a meaningful pattern between unrelated or random things."},
-    {q:"How many hearts does an octopus have?",o:["One", "Two", "Four", "Three"],a:3,w:"Octopuses have three hearts and blue, copper-based blood."}
+    {q:"Who will be Victoria's next premier?",o:["Ben Carroll", "Jess Wilson", "Brad Battin", "Jacinta Allan"],a:1,w:"Jess Wilson's Coalition won the election in a landslide."},
+    {q:"Which seat did outgoing Premier Ben Carroll lose?",o:["Bentleigh", "Frankston", "Niddrie", "Footscray"],a:2,w:"Carroll lost Niddrie, the first premier to lose his seat since World War II."},
+    {q:"Which party ran second on primary votes in early Victorian counting?",o:["Labor", "The Greens", "One Nation", "Independents"],a:2,w:"One Nation was second on primaries; Labor ran third."},
+    {q:"Which seat is One Nation projected to win, its first Victorian lower-house seat?",o:["Pakenham", "Kalkallo", "Melbourne", "Carrum"],a:1,w:"The ABC projects Troy Steans to win Kalkallo from minister Ros Spence."},
+    {q:"Where did Brent crude settle on Friday?",o:["US$83.33", "US$89.37", "US$98.06", "US$95.44"],a:3,w:"January Brent settled at US$95.44, down 1.2% on the day but up 3.1% for the week."},
+    {q:"What is OPEC+ expected to do with output targets at today's meeting?",o:["Keep them unchanged in the March quarter of 2027", "Cut them by 2 million barrels a day", "Raise them sharply", "Scrap quotas entirely"],a:0,w:"Three sources told Reuters the group agreed in principle to hold targets in Q1 2027."},
+    {q:"How many ships does CENTCOM say its blockade of Iran has disabled?",o:["Two", "Six", "17", "158"],a:1,w:"CENTCOM says it has disabled six ships and redirected 158; the latest was the Pacific Archer."},
+    {q:"When is Jensen Huang's transcribed interview with three House committees (US time)?",o:["23 Nov", "3 Dec", "1 Dec", "10 Dec"],a:2,w:"He sits the House interview on 1 Dec; the Senate Banking Committee says he testifies on 3 Dec."},
+    {q:"Which company confirmed a possible all-cash offer for Imperial Brands?",o:["Philip Morris", "British American Tobacco", "Japan Tobacco", "Altria"],a:3,w:"Seeking Alpha reports Altria confirmed a possible all-cash offer."},
+    {q:"Which company has overtaken Pernod Ricard as India's biggest spirits seller?",o:["Diageo", "Campari", "Brown-Forman", "Suntory"],a:0,w:"The Drinks Business reports Diageo has overtaken Pernod Ricard in India."},
+    {q:"How much territory does Ukraine say Operation Bear Trap has retaken in Kharkiv?",o:["50 sq km", "200 sq km", "1,000 sq km", "14 sq km"],a:1,w:"Ukraine says it has retaken 200 sq km and 14 settlements since 20 Nov."},
+    {q:"What does 'liminal' mean?",o:["Brightly lit", "Strictly limited", "In-between or transitional", "Easily angered"],a:2,w:"Merriam-Webster: of an intermediate state or phase; from Latin limen, threshold."}
   ]
 };
 const $=s=>document.querySelector(s);
