@@ -50,140 +50,140 @@ body{margin:0}
 <script>
 /* QUIZ DATA: replaced daily. Each question: q, options (4), answer (index), why. */
 const QUIZ = {
- "date": "Tuesday 1 December 2026",
+ "date": "Wednesday 2 December 2026",
  "intro": "12 questions on today's Morning Briefing. Tap an answer to see whether you're right and why.",
  "questions": [
   {
-   "q": "How many seats is Spain's People's Party on track for after Sánchez's snap election?",
+   "q": "What did Iran's IRGC navy say happened to three tankers leaving the Strait of Hormuz?",
    "o": [
+    "They were seized",
+    "They struck mines",
+    "They were turned back by the US Navy",
+    "They ran aground"
+   ],
+   "a": 1,
+   "w": "The IRGC navy said three tankers hit mines leaving the strait, and one caught fire."
+  },
+  {
+   "q": "About how much did WTI crude futures jump overnight?",
+   "o": [
+    "0.5%",
+    "1.5%",
+    "4.3%",
+    "9%"
+   ],
+   "a": 2,
+   "w": "WTI January futures rose 4.26% to US$85.91."
+  },
+  {
+   "q": "Where did the ASX 200 close on Tuesday?",
+   "o": [
+    "8,998.2",
+    "8,929.0",
+    "9,050.4",
+    "8,905.0"
+   ],
+   "a": 0,
+   "w": "The ASX 200 rose 0.8% to 8,998.2, with all 11 sectors higher."
+  },
+  {
+   "q": "Which ASX sector led Tuesday's gains?",
+   "o": [
+    "Technology",
+    "Materials",
+    "Health care",
+    "Energy"
+   ],
+   "a": 3,
+   "w": "Energy rose 3.6% after a US$13 billion US pipeline deal."
+  },
+  {
+   "q": "How many US job openings were reported for October?",
+   "o": [
+    "About 6.9 million",
+    "About 7.7 million",
+    "About 8.5 million",
+    "About 7.1 million"
+   ],
+   "a": 1,
+   "w": "Openings were about 7.7 million against 7.44 million expected."
+  },
+  {
+   "q": "How far did Australian home values fall in November, per Cotality?",
+   "o": [
+    "0.3%",
+    "1.7%",
+    "3.5%",
+    "5.0%"
+   ],
+   "a": 1,
+   "w": "Home values fell 1.7% and are 8.5% below the April peak."
+  },
+  {
+   "q": "Which party's support lets Labor pass the Australia–EU free trade deal without the Coalition?",
+   "o": [
+    "One Nation",
+    "The Teals",
+    "The Greens",
+    "The Nationals"
+   ],
+   "a": 2,
+   "w": "The Greens said they will back the deal."
+  },
+  {
+   "q": "How many seats did Spain's People's Party win?",
+   "o": [
+    "116",
+    "152",
     "176",
-    "133",
-    "52",
-    "150"
-   ],
-   "a": 1,
-   "w": "The PP is on track for 133 of 350 seats, and with Vox's 52 the bloc passes the 176-seat majority."
-  },
-  {
-   "q": "What did the Chicago PMI print on Monday, against 55.0 expected?",
-   "o": [
-    "52.1",
-    "54.8",
-    "57.4",
-    "61.0"
-   ],
-   "a": 2,
-   "w": "The Chicago PMI hit 57.4 against a 55.0 consensus, pushing Treasury yields higher."
-  },
-  {
-   "q": "Roughly where was the US 2-year Treasury yield in Monday's session?",
-   "o": [
-    "4.78%",
-    "3.95%",
-    "4.98%",
-    "5.35%"
-   ],
-   "a": 0,
-   "w": "The 2-year rose 6 bp to 4.78%; 4.98% was the 10-year."
-  },
-  {
-   "q": "Which company's CEO briefs three House committees today (US time)?",
-   "o": [
-    "Apple",
-    "Intel",
-    "Tesla",
-    "Nvidia"
+    "132"
    ],
    "a": 3,
-   "w": "Jensen Huang of Nvidia faces House interviews Tuesday and an open hearing Thursday (US time)."
+   "w": "The PP won 132 seats and Vox 52, a right-wing majority."
   },
   {
-   "q": "How close to Aden are Houthi positions reported to be?",
+   "q": "Who is making his first state visit to China?",
    "o": [
-    "About 60 km",
-    "About 5 km",
-    "About 250 km",
-    "About 600 km"
+    "Kim Jong-un",
+    "Vladimir Putin",
+    "Narendra Modi",
+    "Recep Tayyip Erdogan"
    ],
    "a": 0,
-   "w": "The ABC reports Houthi positions as close as 60 km from Aden."
+   "w": "Kim Jong-un began his first state visit and met Xi Jinping."
   },
   {
-   "q": "Which country says it is sending troops to Saudi Arabia under the Mecca defence pact?",
+   "q": "What share of US spirits sales do prepared cocktails now make up, per Jefferies?",
    "o": [
-    "Egypt",
-    "Türkiye",
-    "Pakistan",
-    "Jordan"
+    "8.5%",
+    "12%",
+    "20.1%",
+    "35%"
    ],
    "a": 2,
-   "w": "Pakistan's military says it is sending troops to help defend Saudi Arabia against the Houthis."
+   "w": "Prepared cocktails were 20.1% of US spirits sales, up from 8.5% in 2022."
   },
   {
-   "q": "Which Victorian Labor figure lost the seat of Niddrie?",
+   "q": "Which country closed its southern border crossings with Russia for at least six months?",
    "o": [
-    "Jacinta Allan",
-    "Ben Carroll",
-    "Gabrielle Williams",
-    "Daniel Andrews"
-   ],
-   "a": 1,
-   "w": "Outgoing premier Ben Carroll lost Niddrie; Gabrielle Williams kept Dandenong."
-  },
-  {
-   "q": "Which software stocks slid after Anthropic said it would build more software in-house?",
-   "o": [
-    "Seagate and Western Digital",
-    "Micron and Broadcom",
-    "Adobe, Salesforce and Workday",
-    "Tesla and Amazon"
-   ],
-   "a": 2,
-   "w": "Adobe, Salesforce, HubSpot, ServiceNow and Workday slid; storage names like Seagate rallied."
-  },
-  {
-   "q": "In which country did Diageo overtake Pernod Ricard as the biggest drinks company by revenue?",
-   "o": [
-    "China",
-    "Brazil",
-    "Mexico",
-    "India"
+    "Finland",
+    "Latvia",
+    "Poland",
+    "Estonia"
    ],
    "a": 3,
-   "w": "United Spirits, Diageo's Indian arm, overtook Pernod Ricard India on FY26 revenue."
+   "w": "Estonia shut the crossings after a suspected sabotage attack it blames on Russia."
   },
   {
-   "q": "Where was the last US-Russia-Ukraine trilateral round held?",
+   "q": "Which film star's death at 93 is in today's pop culture?",
    "o": [
-    "Abu Dhabi",
-    "Istanbul",
-    "Geneva",
-    "Riyadh"
+    "Michael Caine",
+    "Sean Connery",
+    "Anthony Hopkins",
+    "Ian McKellen"
    ],
    "a": 0,
-   "w": "The previous trilateral round was in Abu Dhabi on 10-11 November."
-  },
-  {
-   "q": "What does 'sangfroid' mean?",
-   "o": [
-    "A cold, damp climate",
-    "Self-possession under strain",
-    "A sudden loss of nerve",
-    "A family bloodline"
-   ],
-   "a": 1,
-   "w": "Merriam-Webster: self-possession or imperturbability, especially under strain."
-  },
-  {
-   "q": "How long is a day on Venus, according to NASA?",
-   "o": [
-    "24 Earth hours",
-    "117 Earth days",
-    "225 Earth days",
-    "243 Earth days"
-   ],
-   "a": 3,
-   "w": "A Venus day is 243 Earth days, longer than its 225-day year."
+   "w": "Michael Caine, star of The Italian Job and the Batman trilogy, died aged 93."
   }
  ]
 };
